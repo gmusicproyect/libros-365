@@ -1,0 +1,26 @@
+{
+  "verifier_thresholds": {
+    "E1": {
+      "pass_condition": "all_binary_checks_true"
+    },
+    "E2": {
+      "requirements_passed": 100.0,
+      "tests_passed": true
+    },
+    "E3": {
+      "schema_valid": true,
+      "f1_macro_min": 0.8,
+      "missing_fields_rate_max": 0.05,
+      "hallucination_flags_max": 0
+    }
+  },
+  "evaluation_rubric": {
+    "objective_weight": 0.4,
+    "quality_weight": 0.25,
+    "autonomy_weight": 0.2,
+    "robustness_weight": 0.15,
+    "global_pass_min": 70,
+    "manual_review_min": 60,
+    "manual_review_max_exclusive": 70
+  }
+}

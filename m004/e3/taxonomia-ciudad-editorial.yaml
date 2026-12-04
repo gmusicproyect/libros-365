@@ -1,0 +1,12 @@
+cities:
+  - VALPARAISO
+  - CONCEPCION
+genres:
+  - cronica
+  - ensayo
+  - entrevista
+themes:
+  - patrimonio
+  - memoria
+  - archivo
+  - periodismo-local

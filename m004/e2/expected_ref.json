@@ -1,0 +1,10 @@
+{
+  "exercise_id": "E2",
+  "requirements": ["R1", "R2", "R3", "R4", "R5", "R6"],
+  "expected_on_dataset": {
+    "total_records": 3,
+    "active_records": 2,
+    "avg_score": 0.6367,
+    "top_active_ids": ["u-2", "u-1"]
+  }
+}

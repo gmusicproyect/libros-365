@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "source_id": "fuente-01",
+      "city": "VALPARAISO",
+      "genre": "cronica",
+      "theme": "memoria",
+      "claim": "La nota describe memorias barriales del puerto.",
+      "evidence_quote": "Las crónicas del puerto documentan oficios, conversaciones y memorias de cerro."
+    },
+    {
+      "source_id": "fuente-02",
+      "city": "CONCEPCION",
+      "genre": "ensayo",
+      "theme": "archivo",
+      "claim": "La nota prioriza archivo comunitario y cuidado local.",
+      "evidence_quote": "El archivo vecinal preserva relatos de emergencia, cuidado y organización."
+    }
+  ]
+}

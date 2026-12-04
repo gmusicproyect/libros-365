@@ -1,0 +1,5 @@
+[
+  {"id": "u-1", "name": " Ana ", "category": "A", "score": 0.91, "active": true},
+  {"id": "u-2", "name": "bruno", "category": "b", "score": 1.2, "active": true},
+  {"id": "u-3", "name": " Carla ", "category": "C", "score": -0.3, "active": false}
+]

@@ -1,0 +1,78 @@
+{
+  "frozen_at_utc": "2026-12-04T22:27:46.403047+00:00",
+  "algorithm": "sha256",
+  "artifacts": [
+    {
+      "path": "/agent/repos/libros-365/m004/e1/bug_total_v2.py",
+      "sha256": "3e1e849e43958d294ca8959344aee5c15a9c151a4e36e6df561d136b1cffc32a"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/e1/INSTRUCCIONES.md",
+      "sha256": "aae2715acd37c2d150e1283c0233d87f43c2e0234378991ee69d581a0a703fff"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/e1/expected_ref.json",
+      "sha256": "d14c57592bde779e1421aa793cb28b72f2d4e766b5960139124d23673476b220"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/e2/processor.py",
+      "sha256": "61bba6a1db7cb325274cfbf8112414a1b45127ddc86ef11a193c50b6257035cd"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/e2/dataset.json",
+      "sha256": "94117c1279f610daf98b0591d2dc820464d4a52424675ec30b150c79eb4b44a6"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/e2/SPEC.md",
+      "sha256": "670ac3db6b2a0a0e3d341c22f221cfc43fe775ba3978223c831ec3bd0a88f5e9"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/e2/expected_ref.json",
+      "sha256": "b63e9c9e911c16f5ad2d702af78177caa68c28c6437bd90f7d661c7c20f59cd7"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/e3/schema-conocimiento.json",
+      "sha256": "1070110af0daa2b6948ad8a23034a9e5cdd18aa12d2865d1162d12950e67c264"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/e3/taxonomia-ciudad-editorial.yaml",
+      "sha256": "2337a7a907392aafc66e9bd9d27f71cb0cfed90e634b089a27d7975682e872e4"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/e3/fuentes/fuente-01.md",
+      "sha256": "68e8e8dba0eca20b463d1c3c316fa51370ee0b1fbb750f35b0737b177a69a660"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/e3/fuentes/fuente-02.md",
+      "sha256": "86899f1b660d71a09ce5a86db67f827b2a1785b03d06cbdd3988d34461dcc244"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/verifiers/verify_e1.py",
+      "sha256": "390b2f6fc7652eb8c5c81973b4ffdb24c3bd690b0c78532c59355c29c7e1fa86"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/verifiers/verify_e2.py",
+      "sha256": "dbde282169eb67c5108ff38a8f75447af7a8a18e166e82316fbc4efa3fe046be"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/verifiers/verify_e3.py",
+      "sha256": "080547bfea97acabb82ad0e44190314e71deb6cb58256d61d3fe71d63f53f2c6"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/prompts/m004-no-fable-v1.txt",
+      "sha256": "81c827cd1c7725104e9738c039764eb2e3b8509f6603d79291eef023fd54b28d"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/prompts/m004-fable-v1.txt",
+      "sha256": "7385a047fce0458af47d995a1d761e1c983c3114b7a1dad80dee51c698762fdc"
+    },
+    {
+      "path": "/agent/repos/libros-365/m004/rubrics/m004-thresholds.json",
+      "sha256": "b81af5b6336efd1c30c9c86103305ee0e1aaf22bcba654964ea7cb9676425aed"
+    },
+    {
+      "path": "/cursor/stores/bc-2b9ac5b6-c7d3-4b92-a853-37eaecca8c9e/internal/m004/golden/e3-golden.json",
+      "sha256": "a26d980348415db7004eac156807a1b6386ff32129efc8dd4e789ae57a19cbc5"
+    }
+  ]
+}

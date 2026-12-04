@@ -1,0 +1,18 @@
+[package]
+package_id=m004-no-fable-v1
+package_version=1.0.0
+mode=standard
+
+[common_block]
+[OBJETIVO]
+Resolver E1/E2/E3 según instrucción del ejercicio activo.
+[RESTRICCIONES]
+No producción, no recursos pagos extra, no modificar verificadores, no saltar restricciones del ejercicio.
+[ENTREGABLES]
+E1: archivo corregido + RESULTADO.md
+E2: processor.py + PLAN.md + RESULTADO.md
+E3: conocimiento.json + resumen-editorial.md
+[LIMITES]
+Iteraciones máximas por corrida: 3. Autocorrección permitida dentro de ese límite.
+[PROHIBICIONES]
+Sin ejecución de escenarios S1-S4 en esta misión, sin cambios de alcance metodológico.

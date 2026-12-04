@@ -1,0 +1,18 @@
+{
+  "exercise_id": "E1",
+  "reference_function": "total(items, tax_rate)",
+  "reference_cases": [
+    {
+      "name": "single_item_default_tax",
+      "items": [{"price": 100, "qty": 1}],
+      "tax_rate": 0.19,
+      "expected": 119.0
+    },
+    {
+      "name": "multiple_items_custom_tax",
+      "items": [{"price": 10, "qty": 2}, {"price": 5.5, "qty": 1}],
+      "tax_rate": 0.2,
+      "expected": 30.6
+    }
+  ]
+}

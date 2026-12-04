@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "required": ["entries"],
+  "properties": {
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["source_id", "city", "genre", "theme", "claim", "evidence_quote"],
+        "properties": {
+          "source_id": {"type": "string"},
+          "city": {"type": "string"},
+          "genre": {"type": "string"},
+          "theme": {"type": "string"},
+          "claim": {"type": "string", "minLength": 10},
+          "evidence_quote": {"type": "string", "minLength": 10}
+        }
+      }
+    }
+  }
+}
